@@ -1,0 +1,14 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"EmbeddingsMeta",
+  "type":"object",
+  "required":["schema_version","version","dim","size"],
+  "properties":{
+    "schema_version":{"type":"string"},
+    "version":{"type":"string"},
+    "dim":{"type":"integer","minimum":1},
+    "size":{"type":"integer","minimum":1}
+  },
+  "additionalProperties":true
+}
+

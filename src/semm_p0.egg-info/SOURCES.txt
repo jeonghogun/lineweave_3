@@ -1,0 +1,11 @@
+pyproject.toml
+src/io/schema.py
+src/io/utils.py
+src/p0/run_p0.py
+src/semm_p0.egg-info/PKG-INFO
+src/semm_p0.egg-info/SOURCES.txt
+src/semm_p0.egg-info/dependency_links.txt
+src/semm_p0.egg-info/requires.txt
+src/semm_p0.egg-info/top_level.txt
+tests/test_roundtrip.py
+tests/test_schema.py

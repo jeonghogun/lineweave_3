@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "artifacts": {
+    "artifacts/p0/tokens.json": {
+      "sha256": "bc2203c75b7479a4a1565fb25007ff50627e83a3e28f623504bdf12e2b0c47a6"
+    },
+    "artifacts/p0/labels.json": {
+      "sha256": "c8a535df842f55e448bdd1f81fe9b0e8012dd07f8828c110c41ab5e86549860f"
+    },
+    "artifacts/p0/freq.json": {
+      "sha256": "6fdcfeab7054296e683314840248533086fb2849e9bd766901508bfceceb0efb"
+    },
+    "artifacts/p1/U.npy": {
+      "sha256": "04803f7683b77bb78387d03955341c9c9d52d0a5fea8b82676cd3b75d383353a"
+    },
+    "artifacts/p1/x3d.npy": {
+      "sha256": "fa13ac5f74fcb5418d5101edbaed0e00084a6270a534c1bf515c1c811fc64205"
+    },
+    "artifacts/p1/qc.json": {
+      "sha256": "9ffb2f2303b7c0118cf93c709fbab1f890a215702bbdad32b6131eed14eb4573"
+    },
+    "artifacts/p1/report.md": {
+      "sha256": "c7665d8a8905010024e95c3634c22db05307eeae9112c03902914ca024d1adfd"
+    },
+    "artifacts/p2/mesh.npz": {
+      "sha256": "35c30e6279ee09949b9d9c13121f90d6f512085b6fc2ce9f429de382b3193f3a"
+    },
+    "artifacts/p2/mapping.npy": {
+      "sha256": "92a5d6ed9a64cd20a49b023c71c5269d0ed220c5e92bb291ae951e13433f9418"
+    },
+    "artifacts/p2/qc.json": {
+      "sha256": "d406851abd3b385459a25e114bd57424d94c788bab51afa903373bfb6d94eb7d"
+    },
+    "artifacts/p2/report.md": {
+      "sha256": "bcf2d44003e576dfb2ae7cb9ae862579fbf2b9e89a254fb418be344f745a0554"
+    }
+  }
+}

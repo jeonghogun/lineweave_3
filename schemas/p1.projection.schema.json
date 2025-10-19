@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"P1Projection",
+  "type":"object",
+  "required":["schema_version","metrics","shapes","settings"],
+  "properties":{
+    "schema_version":{"type":"string"},
+    "metrics":{
+      "type":"object",
+      "required":["trustworthiness_k","tw_boot_mean","tw_boot_std",
+                  "pair_separation_sigma_min","anchor_cosine_mean",
+                  "axis_variance_gain_sum","axis_variance_gain_axes"],
+      "properties":{
+        "trustworthiness_k":{"type":"number","minimum":0,"maximum":1},
+        "tw_boot_mean":{"type":"number","minimum":0,"maximum":1},
+        "tw_boot_std":{"type":"number","minimum":0.0},
+        "pair_separation_sigma_min":{"type":"number"},
+        "anchor_cosine_mean":{"type":"number"},
+        "axis_variance_gain_sum":{"type":"number","minimum":0},
+        "axis_variance_gain_axes":{"type":"array","items":{"type":"number"}}
+      }
+    },
+    "shapes":{"type":"object","required":["U","x3d"]},
+    "settings":{"type":"object","required":["preprocess","k_used"]}
+  },
+  "additionalProperties":true
+}

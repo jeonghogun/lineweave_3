@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"CorpusTokens",
+  "type":"object",
+  "required":["schema_version","tokens"],
+  "properties":{
+    "schema_version":{"type":"string"},
+    "tokens":{
+      "type":"array",
+      "items":{"type":"array","items":{"type":"string"}}
+    }
+  },
+  "additionalProperties":true
+}
+

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.1.0",
+  "metrics": {
+    "trustworthiness_k": 0.546718526100307,
+    "tw_boot_mean": 0.5483107035607035,
+    "tw_boot_std": 0.002563368048236978,
+    "pair_separation_sigma_min": 27.243164596288725,
+    "anchor_cosine_mean": 0.9999999999999137,
+    "axis_variance_gain_sum": 3.000166468497836,
+    "axis_variance_gain_axes": [
+      1.000054980446833,
+      1.0000554283464616,
+      1.0000560597045416
+    ]
+  },
+  "shapes": {
+    "U": [
+      50,
+      3
+    ],
+    "x3d": [
+      1000,
+      3
+    ]
+  },
+  "settings": {
+    "preprocess": "whiten",
+    "k_used": 15
+  }
+}

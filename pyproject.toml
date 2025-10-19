@@ -1,0 +1,6 @@
+[project]
+name = "semm-p0"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.23.0","numpy>=1.26.0"]
+

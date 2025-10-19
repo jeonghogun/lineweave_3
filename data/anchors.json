@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "axes": [
+    {
+      "name": "axis1",
+      "pairs": [
+        {"pos": "good", "neg": "bad"},
+        {"pos": "nice", "neg": "awful"}
+      ]
+    },
+    {
+      "name": "axis2", 
+      "pairs": [
+        {"pos": "life", "neg": "death"},
+        {"pos": "birth", "neg": "funeral"}
+      ]
+    },
+    {
+      "name": "axis3",
+      "pairs": [
+        {"pos": "create", "neg": "destroy"},
+        {"pos": "build", "neg": "ruin"}
+      ]
+    }
+  ]
+}

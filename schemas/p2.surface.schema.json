@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P2Surface",
+  "type": "object",
+  "required": ["schema_version", "metrics", "params"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "metrics": {
+      "type": "object",
+      "required": [
+        "self_intersections",
+        "topology_preserve", 
+        "detJ_mean",
+        "lipschitz",
+        "area_distortion",
+        "invert_err_mean",
+        "valid_ts_ratio"
+      ],
+      "properties": {
+        "self_intersections": {"type": "integer", "minimum": 0},
+        "topology_preserve": {"type": "number", "minimum": 0, "maximum": 1},
+        "detJ_mean": {"type": "number"},
+        "lipschitz": {"type": "number", "minimum": 0},
+        "area_distortion": {"type": "number", "minimum": 0},
+        "invert_err_mean": {"type": "number", "minimum": 0},
+        "valid_ts_ratio": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "params": {
+      "type": "object",
+      "required": ["a", "b", "kappa", "lam", "w"],
+      "properties": {
+        "a": {"type": "number"},
+        "b": {"type": "number"},
+        "kappa": {"type": "number"},
+        "lam": {"type": "number"},
+        "w": {"type": "number"}
+      }
+    }
+  },
+  "additionalProperties": true
+}
+
